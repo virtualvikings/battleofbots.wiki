@@ -1,0 +1,1 @@
+Your bot is the main character in the game and it will fight against other person's bots. Bots have [stats](Code#bot-variables), which can be used in your strategy.
