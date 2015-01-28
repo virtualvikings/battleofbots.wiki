@@ -1,0 +1,1 @@
+In the editor you'll be able to edit your code. To program your bot, you can make use of multiple statements and variables.
