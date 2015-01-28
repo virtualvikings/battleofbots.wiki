@@ -1,0 +1,1 @@
+Where the battle takes place. The field is 10 x 10 in size and has obstacles on it, like rocks, water and trees.
