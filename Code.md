@@ -31,8 +31,8 @@ The users are able to use stats of their bots, given as variables:
 * `HP` the health points of your bot (0 - 10);
 * `RANDOM` a random number (0 - 100);
 * `TURNS` the current turns that have been played (0 - 2000);
-* `X` your x-coordinate (0-11);
-* `Y` your y-coordinate (0-11);
+* `X` your x-coordinate (0-9);
+* `Y` your y-coordinate (0-9);
 * `VIEW_L` that what is left next to your bot (0 = nothing, 100 = enemy, rest = obstacle)
 * `VIEW_LF` that what is left in front of your bot (0 = nothing, 100 = enemy, rest = obstacle)
 * `VIEW_F` that what is in front of your bot (0 = nothing, 100 = enemy, rest = obstacle)
