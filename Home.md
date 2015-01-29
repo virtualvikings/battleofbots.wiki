@@ -1,1 +1,1 @@
-Welcome to the battleofbots wiki!
+Battle of Bots is a strategy game developed by Virtual Vikings. The main goal of the game is to battle other people's bots and defeating them. To do so, one must program the behaviour of his [bot](Bot) in our easy to learn [code](Code). The code will determine both bot's next moves, by using the given strategies. The bot with the best strategy will conquer!
