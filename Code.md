@@ -39,5 +39,10 @@ The users are able to use stats of their bots, given as variables:
 * `VIEW_RF` that what is left in front of your bot (0 = nothing, 100 = enemy, rest = obstacle)
 * `VIEW_R` that what is right next to your bot (0 = nothing, 100 = enemy, rest = obstacle)
 
+### Labels
+**Label:** `label a`
+<br />
+**Goto:** `goto a`
+
 ### Combining all elements
 `if (a < 3)` `b = b + 1` `if (HP - 3 > d + 1)`
